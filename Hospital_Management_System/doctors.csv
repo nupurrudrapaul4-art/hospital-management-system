@@ -1,0 +1,9 @@
+DoctorID,DoctorName,Department,Qualification,Experience,Fee
+1,Dr. Anil Sharma,General Medicine,MBBS MD,15,500
+2,Dr. Meera Nair,Cardiology,MBBS DM,12,900
+3,Dr. Rohit Verma,Orthopaedics,MBBS MS,10,700
+4,Dr. Sunita Rao,Paediatrics,MBBS DCH,8,600
+5,Dr. Kavita Iyer,Gynaecology,MBBS MD,14,800
+6,Dr. Imran Khan,Neurology,MBBS DM,11,1000
+7,Dr. Alok Banerjee,Dermatology,MBBS MD,7,600
+8,Dr. Shreya Pal,ENT,MBBS MS,9,650

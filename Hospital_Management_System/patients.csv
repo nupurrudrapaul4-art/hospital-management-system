@@ -1,0 +1,21 @@
+PatientID,Name,Age,Gender,Blood,City,Disease,Status
+1,Rahul Das,34,Male,B+,Agartala,Fever,OPD
+2,Sneha Debnath,28,Female,O+,Udaipur,Migraine,OPD
+3,Arjun Saha,45,Male,A+,Agartala,Hypertension,Admitted
+4,Priya Majumder,52,Female,AB+,Dharmanagar,Diabetes,Admitted
+5,Subrata Roy,61,Male,O-,Kailashahar,Heart Disease,Admitted
+6,Anita Chakraborty,39,Female,B-,Agartala,Asthma,OPD
+7,Debashis Nath,23,Male,A-,Belonia,Fracture,Discharged
+8,Moumita Paul,31,Female,O+,Agartala,Typhoid,Discharged
+9,Kaushik Bhowmik,8,Male,B+,Udaipur,Viral Fever,OPD
+10,Ritu Sen,6,Female,A+,Agartala,Cold and Cough,OPD
+11,Tapan Sarkar,67,Male,AB-,Teliamura,Arthritis,OPD
+12,Sima Deb,49,Female,O+,Ambassa,Thyroid,OPD
+13,Biplab Ghosh,55,Male,B+,Agartala,Kidney Stone,Admitted
+14,Nandini Acharjee,26,Female,A+,Sonamura,Pregnancy Care,OPD
+15,Ankur Dhar,18,Male,O+,Agartala,Dengue,Admitted
+16,Pooja Biswas,36,Female,B+,Dharmanagar,Skin Allergy,OPD
+17,Manoj Kar,72,Male,O+,Kailashahar,Cataract,Discharged
+18,Rina Roy,44,Female,AB+,Udaipur,Back Pain,OPD
+19,Sourav Dey,30,Male,A-,Belonia,Appendicitis,Discharged
+20,Tanmoy Shil,14,Male,B-,Agartala,Tonsillitis,OPD
